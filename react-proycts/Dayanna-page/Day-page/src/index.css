@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .card-wrapper {
+    @apply relative bg-white w-[700px] m-auto flex   h-auto gap-5 rounded-3xl p-7 overflow-hidden; 
+  }
+  .card-hab{
+    @apply bg-white w-[300px] h-[350px] rounded-3xl relative bg-gradient-to-b from-medio to-claro overflow-hidden
+  } 
+  .card-hab::before{
+    background: conic-gradient(
+
+    rgba(107, 178, 178, 1) 0deg,
+        transparent 100deg
+    );
+    @apply absolute h-[150%] w-[150%] left-[-25%] top-[-25%] content-[''] animate-border-spin;
+    filter: blur(50px);
+  
+  }
+  .card-content{
+    @apply absolute w-[calc(100%-10px)] h-[calc(100%-10px)] top-[5px] left-[5px]  bg-gradient-to-b from-medio to-claro rounded-3xl p-8
+  }
+}

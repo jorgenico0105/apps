@@ -1,0 +1,10 @@
+import { ReactNode } from "react";
+
+
+export default function ErrorMessage({children}:{children:ReactNode}) {
+  return (
+    <div className="text-center bg-red-100 text-red-500 font-bold p-3 uppercase text-sm">
+        {children}
+    </div>
+  )
+}
